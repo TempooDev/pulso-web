@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["XK55266QL6.dev.tempoo.Mana"],
+        "components": [
+          { "/": "/l/*", "comment": "Invitaciones a ligas" }
+        ]
+      }
+    ]
+  }
+}
